@@ -1,0 +1,42 @@
+# Environment variables
+.env
+.env.local
+.env.production
+.env.dev
+
+# Python cache
+_pycache_/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Large files
+*.zip
+*.rar
+*.tar.gz
+
+# Media files
+*.jpg
+*.png
+*.mp4
+*.mp3
+
+# OS files
+.DS_Store
+Thumbs.db
+
